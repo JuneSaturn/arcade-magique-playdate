@@ -1,7 +1,13 @@
 # Magic Arcade: Monochrome Lua Edition
-### A minigame bundle exclusively for Playdate.
+A minigame bundle made exclusively for [Playdate](https://play.date), and part of the [Magic Arcade](https://github.com/JuneSaturn/arcade-magique) project.
 
-* Minesweeper
-* Sudoku
-* Snake
-* Old Maid
+This edition is in early development and not playable yet.
+
+## Games
+
+| Game | Status |
+|---|---|
+| Minesweeper | ⌛ PLANNED |
+| Old Maid | ⌛ PLANNED |
+| Snake | ⌛ PLANNED |
+| Sudoku | ⌛ PLANNED |

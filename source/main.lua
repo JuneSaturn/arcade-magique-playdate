@@ -87,8 +87,8 @@ local function boot_scene(scene)
     elseif scene == 1 then
         -- Magic Arcade Logo
         gfx.setBackgroundColor(gfx.kColorWhite)
-        local logoArcadeMagique = gfx.image.new("images/player")
-        assert(logoArcadeMagique, "Cannot load images/player.png")
+        local logoArcadeMagique = gfx.image.new("images/cell_numeric")
+        assert(logoArcadeMagique, "Cannot load images/cell_numeric.png")
         logoArcadeMagique:drawRotated(lx, ly, lAngle)
 
         local info = string.format("MENU: %d   CURSOR: %d", UI.menu, UI.cursor)

@@ -7,7 +7,7 @@ require "games/sudoku"
 local pd <const> = playdate
 local gfx <const> = pd.graphics
 
-local lang = "ko"
+local lang = "en"
 local sceneNum = 0
 
 UI = {
@@ -91,6 +91,7 @@ local function boot_scene(scene)
         assert(logoArcadeMagique, "Cannot load images/cell_numeric.png")
         logoArcadeMagique:drawRotated(lx, ly, lAngle)
 
+        -- Debug text
         local info = string.format("MENU: %d   CURSOR: %d", UI.menu, UI.cursor)
         gfx.drawTextAligned(info, 390, 8, kTextAlignment.right)
 
